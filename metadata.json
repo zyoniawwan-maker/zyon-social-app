@@ -1,0 +1,8 @@
+{
+  "name": "Zyon",
+  "description": "A premium, modern social media application inspired by Instagram, featuring home feed, stories, reels, messaging, and profile management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
